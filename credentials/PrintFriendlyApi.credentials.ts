@@ -27,7 +27,7 @@ export class PrintFriendlyApi implements ICredentialType {
 			default: '',
 			required: true,
 			description:
-				'Get a free key at https://www.printfriendly.com/me/api-key. The free plan includes 100 documents a month.',
+				'Get a key at https://www.printfriendly.com/me/api-key. Every plan starts with a 14-day free trial.',
 		},
 		{
 			displayName: 'API Base URL',
