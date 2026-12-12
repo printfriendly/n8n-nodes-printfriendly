@@ -51,7 +51,7 @@ Then restart n8n. See the n8n guide to [installing community nodes](https://docs
 
 The node uses one credential, **PrintFriendly API**.
 
-1. Get a free API key at [printfriendly.com/me/api-key](https://www.printfriendly.com/me/api-key). The free plan includes 100 documents a month and needs no card.
+1. Get an API key at [printfriendly.com/me/api-key](https://www.printfriendly.com/me/api-key). Every plan starts with a 14-day free trial that includes 100 documents.
 2. In n8n, create a **PrintFriendly API** credential.
 3. Paste the key into **API Key**.
 
@@ -184,11 +184,11 @@ A response that is not JSON at all (for example a firewall block page) is report
 
 These come from the [API documentation](https://www.printfriendly.com/api/instructions/v2).
 
-- **Documents:** the free plan includes 100 a month. One successful call is one document, whatever the output. Paid plans include more.
-- **Free plan PDFs** carry the line "Made with the PrintFriendly API" at the foot of every page. HTML output carries it once at the end. Markdown, JSON, text and Word have none. Paid plans have none.
-- **Request rate:** 10 requests a minute on the free plan, 120 on paid plans. Reading a job has its own limit: 120 a minute on the free plan, 600 on paid plans.
+- **Documents:** each plan includes a number of documents a month, and its 14-day free trial includes 100. One successful call is one document, whatever the output.
+- **Request rate:** 120 requests a minute. Reading a job has its own limit: 600 a minute.
 - **Time:** a synchronous call answers within 27 seconds, or with `render_timeout`. An asynchronous job has up to 55 seconds.
-- **Background jobs:** 3 unfinished jobs per key on the free plan, 20 on paid plans. Jobs and their results are kept for 48 hours.
+- **Background jobs:** 20 unfinished jobs per key. Jobs and their results are kept for 48 hours.
+- **The Free plan** ends on January 15, 2027. Until then, a key still on it has 100 documents a month, 10 requests a minute and 3 unfinished jobs, and its PDFs carry the line "Made with the PrintFriendly API". After that, it needs a plan to keep working.
 - **Size:** HTML up to 2 MB of markup (50 MB with embedded images). Markdown up to 1 MB.
 - **Files:** PDF and Word links work for 48 hours. Download them if you need them longer.
 - Use is governed by the [Acceptable Use Policy](https://www.printfriendly.com/acceptable-use-policy).
